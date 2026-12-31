@@ -1,0 +1,4 @@
+# No third-party dependencies: the app, the local TF-IDF planner and the
+# hosted-model provider layer (urllib) all run on the Python 3.11+
+# standard library. Hosted features are enabled by OPENAI_API_KEY in the
+# environment, not by extra packages.

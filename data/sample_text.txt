@@ -1,0 +1,7 @@
+Photosynthesis is how green plants convert sunlight, water and carbon dioxide into glucose and oxygen. Chlorophyll in the leaves absorbs mostly blue and red light, which is why leaves look green. The overall equation stores light energy as chemical energy in sugar.
+
+The light-dependent reactions happen in the thylakoid membranes of chloroplasts. Water molecules are split, releasing oxygen, and the energy carriers ATP and NADPH are produced. These carriers power the next stage.
+
+The Calvin cycle then uses ATP and NADPH to fix carbon dioxide into organic molecules. The enzyme RuBisCO attaches carbon dioxide to a five-carbon sugar. After several turns of the cycle, the plant produces glucose that can be stored as starch.
+
+Photosynthesis matters far beyond the plant. It maintains atmospheric oxygen, forms the base of almost every food chain, and its rate limits crop yields. Light intensity, carbon dioxide concentration and temperature each affect the rate, and the slowest factor becomes the limiting factor.

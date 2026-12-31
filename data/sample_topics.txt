@@ -1,0 +1,7 @@
+Built-in topics (try these in the dashboard or POST /api/lesson):
+- backpropagation
+- DBMS normalization
+- Newton's laws
+
+Sample text for a generic lesson is in sample_text.txt — paste it into
+the dashboard's text box or send it as {"text": "..."} to /api/lesson.
